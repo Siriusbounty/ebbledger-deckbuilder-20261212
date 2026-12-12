@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EBBLEDGER — a tide-table deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="hand-column">
+    <div id="brand">
+      <h1>EBBLEDGER</h1>
+      <p>a tide-table deckbuilder</p>
+    </div>
+    <div id="echo-banner" title="Play a card of the echoed suit to resonate">ECHO — none yet</div>
+    <div id="hand"></div>
+    <div id="hand-hint"><b>1–9</b> play · <b>←→</b> mark foe · <b>E</b> end turn · <b>D</b> deck</div>
+  </aside>
+
+  <main id="stage">
+    <header id="topbar"></header>
+    <section id="terraces"></section>
+    <section id="screen"></section>
+    <footer id="logbar"></footer>
+  </main>
+
+  <aside id="rail">
+    <div id="tide-gauge"></div>
+    <div id="piles"></div>
+    <div id="relics"></div>
+    <div id="map-spine"></div>
+    <button id="end-turn">END TURN ⏎</button>
+    <button id="mute">sound: on</button>
+  </aside>
+</div>
+<div id="overlay" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
